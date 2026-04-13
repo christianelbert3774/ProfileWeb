@@ -13,7 +13,7 @@
   const themeToggle = document.getElementById('themeToggle');
   const hamburger   = document.getElementById('hamburger');
   const mobileMenu  = document.getElementById('mobileMenu');
-  const rotTrack    = document.getElementById('rotatingTrack');
+  const rotRole    = document.getElementById('rotatingRole');
 
   /* ── THEME TOGGLE ─────────────────────────────── */
   themeToggle.addEventListener('click', () => {

@@ -1,53 +1,60 @@
 <!DOCTYPE html>
 <html lang="id" data-theme="dark">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Your Name — Portfolio</title>
+  <title>Christian Elbert - Portfolio</title>
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;450;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;450;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap"
+    rel="stylesheet" />
 
-  <!-- Devicons CDN (tech logos) -->
+  <!-- Ikon -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
 
-  <!-- SCROLL PROGRESS -->
+  <!-- Scrolling -->
   <div id="progress-bar"></div>
 
-  <!-- ═══════════════════════════════════════
-       NAVBAR
-  ════════════════════════════════════════ -->
+  <!-- Navbar -->
   <nav id="navbar">
     <div class="nav-container">
-      <a href="#home" class="nav-logo">YN<span class="dot">.</span></a>
+      <a href="#home" class="nav-logo">Chr<span class="dot">.</span></a>
 
       <ul class="nav-links" id="navLinks">
-        <li><a href="#home"       data-num="01">Home</a></li>
-        <li><a href="#about"      data-num="02">About</a></li>
-        <li><a href="#skills"     data-num="03">Skills</a></li>
-        <li><a href="#projects"   data-num="04">Projects</a></li>
+        <li><a href="#home" data-num="01">Home</a></li>
+        <li><a href="#about" data-num="02">About</a></li>
+        <li><a href="#skills" data-num="03">Skills</a></li>
+        <li><a href="#projects" data-num="04">Projects</a></li>
         <li><a href="#experience" data-num="05">Journey</a></li>
-        <li><a href="#contact"    data-num="06">Contact</a></li>
+        <li><a href="#certificates" data-num="06">Certificates</a></li>
+        <li><a href="#contact" data-num="07">Contact</a></li>
       </ul>
 
       <div class="nav-actions">
         <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
           <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
           </svg>
           <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-            <circle cx="12" cy="12" r="5"/>
-            <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
-            <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
           </svg>
         </button>
         <button class="hamburger" id="hamburger" aria-label="Open menu">
@@ -58,97 +65,118 @@
 
     <!-- Mobile Menu -->
     <div class="mobile-menu" id="mobileMenu">
-      <a href="#home"       onclick="closeMenu()"><em>01</em> Home</a>
-      <a href="#about"      onclick="closeMenu()"><em>02</em> About</a>
-      <a href="#skills"     onclick="closeMenu()"><em>03</em> Skills</a>
-      <a href="#projects"   onclick="closeMenu()"><em>04</em> Projects</a>
+      <a href="#home" onclick="closeMenu()"><em>01</em> Home</a>
+      <a href="#about" onclick="closeMenu()"><em>02</em> About</a>
+      <a href="#skills" onclick="closeMenu()"><em>03</em> Skills</a>
+      <a href="#projects" onclick="closeMenu()"><em>04</em> Projects</a>
       <a href="#experience" onclick="closeMenu()"><em>05</em> Journey</a>
-      <a href="#contact"    onclick="closeMenu()"><em>06</em> Contact</a>
+      <a href="#certificates" onclick="closeMenu()"><em>06</em> Certificates</a>
+      <a href="#contact" onclick="closeMenu()"><em>07</em> Contact</a>
     </div>
   </nav>
 
-  <!-- ═══════════════════════════════════════
-       HERO
-  ════════════════════════════════════════ -->
+  <!-- Hero Section-->
   <section id="home">
-    <div class="hero-bg-lines">
-      <div class="hbl l1"></div>
-      <div class="hbl l2"></div>
-      <div class="hbl l3"></div>
-    </div>
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow hero-glow-1"></div>
+    <div class="hero-glow hero-glow-2"></div>
 
     <div class="container hero-container">
       <div class="hero-content">
-        <p class="hero-eyebrow">
-          <span class="eyebrow-dot"></span>
-          Available for opportunities
+        <p class="hero-greeting"> <span class="greeting-line"></span>Hello, I'm</p>
+
+        <h1 class="hero-name">Christian Elbert</h1>
+
+        <p class="hero-role">
+          <span class="hero-role-text" id="rotatingRole">Full-Stack Web Developer</span>
         </p>
 
-        <h1 class="hero-name">
-          Your<br>
-          <em>Name</em>
-        </h1>
-
-        <div class="hero-role-wrap">
-          <span class="hero-role-static">Mahasiswa Informatika</span>
-          <span class="role-divider">/</span>
-          <div class="hero-role-rotating">
-            <div class="rotating-track" id="rotatingTrack">
-              <span>Web Developer</span>
-              <span>Frontend Developer</span>
-              <span>Backend Developer</span>
-              <span>Fullstack Dev</span>
-            </div>
-          </div>
+        <div class="hero-meta">
+          <span class="hero-chip">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+              <path d="M6 12v5c3 3 9 3 12 0v-5" />
+            </svg>
+            Universitas Riau
+          </span>
+          <span class="hero-chip-sep">·</span>
+          <span class="hero-chip">
+            GPA : 3.82
+          </span>
         </div>
 
-        <p class="hero-tagline">
-          Crafting digital experiences with clean code and thoughtful design.
-          Passionate about turning complex problems into elegant solutions.
+        <p class="hero-bio">
+          An Informatics Engineering student who's passionate about solving problems through technology and programming,
+          focused on building modern web and application solutions.
         </p>
 
-        <div class="hero-cta">
-          <a href="#projects" class="btn btn-primary">
-            Lihat Project
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-              <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+        <div class="hero-tags">
+          <span class="hero-tag">
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="3" width="20" height="14" rx="2" />
+              <line x1="8" y1="21" x2="16" y2="21" />
+              <line x1="12" y1="17" x2="12" y2="21" />
+            </svg>
+            Web Development
+          </span>
+          <span class="hero-tag">
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="16 18 22 12 16 6" />
+              <polyline points="8 6 2 12 8 18" />
+            </svg>
+            Frontend & Backend
+          </span>
+          <span class="hero-tag">
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="7" y="2" width="10" height="20" rx="2" />
+              <circle cx="12" cy="18" r="1" />
+            </svg>
+            Mobile App Development
+          </span>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://github.com/yourname" target="_blank" rel="noopener" class="hero-social" aria-label="GitHub">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub"
+              class="icon-invert" width="18" height="18" />
+          </a>
+          <a href="https://linkedin.com/in/yourname" target="_blank" rel="noopener" class="hero-social"
+            aria-label="LinkedIn">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg"
+              alt="LinkedIn" width="18" height="18" />
+          </a>
+          <a href="mailto:yourname@email.com" class="hero-social" aria-label="Email">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
             </svg>
           </a>
-          <a href="#contact" class="btn btn-ghost">Hubungi Saya</a>
         </div>
       </div>
 
       <div class="hero-aside">
-        <!-- Placeholder: replace SVG with <img src="your-photo.jpg"> -->
-        <div class="profile-frame">
-          <div class="profile-placeholder">
+        <!-- Placeholder: replace inner content with <img src="your-photo.jpg" alt="Your Name"> -->
+        <div class="hero-photo">
+          <div class="hero-photo-ring"></div>
+          <div class="hero-photo-inner">
             <svg viewBox="0 0 100 110" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="50" cy="38" r="24" fill="currentColor" opacity=".15"/>
-              <path d="M6 105c0-24.301 19.699-44 44-44s44 19.699 44 44" stroke="currentColor" stroke-width="1.5" fill="none" opacity=".15"/>
+              <circle cx="50" cy="38" r="24" fill="currentColor" opacity=".12" />
+              <path d="M6 105c0-24.301 19.699-44 44-44s44 19.699 44 44" stroke="currentColor" stroke-width="1.5"
+                fill="none" opacity=".12" />
             </svg>
-            <span>Your Photo</span>
+            <span class="photo-label">Your Photo</span>
           </div>
         </div>
 
-        <div class="hero-stats-row">
-          <div class="stat-item"><strong>3+</strong><span>Projects</span></div>
-          <div class="stat-sep"></div>
-          <div class="stat-item"><strong>2+</strong><span>Years</span></div>
-          <div class="stat-sep"></div>
-          <div class="stat-item"><strong>15+</strong><span>Skills</span></div>
+        <div class="hero-status">
+          <span class="status-dot"></span>
+          Available for opportunities
         </div>
       </div>
     </div>
-
-    <div class="scroll-hint">
-      <span>scroll</span>
-      <div class="scroll-line"></div>
-    </div>
   </section>
 
-  <!-- ═══════════════════════════════════════
-       ABOUT
-  ════════════════════════════════════════ -->
+  <!-- About Section -->
   <section id="about">
     <div class="container">
       <div class="section-head reveal">
@@ -163,45 +191,55 @@
             <!-- Placeholder: replace with <img src="about-photo.jpg"> -->
             <div class="about-img-placeholder">
               <svg viewBox="0 0 160 180" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="80" cy="60" r="36" fill="currentColor" opacity=".12"/>
-                <path d="M14 170c0-36.451 29.549-66 66-66s66 29.549 66 66" stroke="currentColor" stroke-width="1.5" fill="none" opacity=".12"/>
+                <circle cx="80" cy="60" r="36" fill="currentColor" opacity=".12" />
+                <path d="M14 170c0-36.451 29.549-66 66-66s66 29.549 66 66" stroke="currentColor" stroke-width="1.5"
+                  fill="none" opacity=".12" />
               </svg>
             </div>
             <div class="about-badge">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
               Open to Work
             </div>
           </div>
 
           <ul class="quick-info">
             <li>
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
               Pekanbaru, Indonesia
             </li>
             <li>
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
               S1 Teknik Informatika
             </li>
             <li>
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
               Full-Stack Web Developer
             </li>
           </ul>
         </div>
 
         <div class="about-text reveal-right">
-          <p>Halo! Saya adalah <strong>mahasiswa Teknik Informatika</strong> yang memiliki
-          minat mendalam dalam pengembangan web — dari antarmuka yang bersih dan responsif
-          hingga arsitektur backend yang terstruktur.</p>
+          <p>Hiiyy! I'm an <strong>Informatics Engineering</strong> student with a strong interest in web and application development, 
+            driven by curiosity and a passion for building meaningful digital solutions.</p>
 
-          <p>Perjalanan saya di dunia teknologi berawal dari keingintahuan sederhana, dan
-          berkembang menjadi kecintaan nyata terhadap proses membangun sesuatu dari nol.
-          Saya percaya bahwa <strong>kode yang baik bukan sekadar yang berjalan,
-          melainkan yang mudah dibaca, dipelihara, dan dikembangkan</strong>.</p>
+          <p>My journey in technology started from simple curiosity, and has evolved into a real passion for the process of building something from scratch.
+            I believe that <strong>good code is not just code that runs,
+              but code that is easy to read, maintain, and develop</strong>.</p>
 
-          <p>Di luar kuliah, saya aktif mengerjakan proyek pribadi, mengikuti komunitas
-          developer, dan terus memperbarui pengetahuan tentang teknologi terkini.
-          Saya senang berkolaborasi dan selalu terbuka untuk belajar hal baru.</p>
+          <p>Beyond academics, I actively work on personal projects, engage with developer communities, and stay up to date with the latest technologies. 
+            I enjoy connecting with others, exchanging ideas, and collaborating on projects that push me to grow both technically and personally.</p>
 
           <div class="about-chips">
             <span class="chip">Problem Solver</span>
@@ -214,9 +252,7 @@
     </div>
   </section>
 
-  <!-- ═══════════════════════════════════════
-       SKILLS
-  ════════════════════════════════════════ -->
+  <!-- Skill Section -->
   <section id="skills">
     <div class="container">
       <div class="section-head reveal">
@@ -231,7 +267,8 @@
           <h3 class="skill-group-label">Frontend</h3>
           <div class="skill-list">
             <div class="skill-item">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+                alt="HTML5" />
               <span>HTML5</span>
             </div>
             <div class="skill-item">
@@ -239,41 +276,39 @@
               <span>CSS3</span>
             </div>
             <div class="skill-item">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"
+                alt="Tailwind" />
               <span>Tailwind CSS</span>
             </div>
             <div class="skill-item">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg"
+                alt="Bootstrap" />
               <span>Bootstrap</span>
             </div>
             <div class="skill-item">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" alt="Vue.js" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg"
+                alt="Vue.js" />
               <span>Vue.js</span>
-            </div>
-            <div class="skill-item">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" />
-              <span>JavaScript</span>
-            </div>
+            </div>            
           </div>
         </div>
 
         <div class="skill-group reveal delay-2">
           <h3 class="skill-group-label">Backend</h3>
-          <div class="skill-list">
+          <div class="skill-list">           
             <div class="skill-item">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP" />
-              <span>PHP</span>
-            </div>
-            <div class="skill-item">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Laravel" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg"
+                alt="Laravel" />
               <span>Laravel</span>
             </div>
             <div class="skill-item">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg"
+                alt="Node.js" />
               <span>Node.js</span>
             </div>
             <div class="skill-item">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="REST API" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg"
+                alt="REST API" />
               <span>REST API</span>
             </div>
           </div>
@@ -287,19 +322,32 @@
               <span>Java</span>
             </div>
             <div class="skill-item">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                alt="JavaScript" />
+              <span>JavaScript</span>
+            </div>
+            <div class="skill-item">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg"
+                alt="C++" />
               <span>C++</span>
             </div>
             <div class="skill-item">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="C#" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"
+                alt="C#" />
               <span>C#</span>
             </div>
             <div class="skill-item">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP" />
+              <span>PHP</span>
+            </div>
+            <div class="skill-item">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                alt="Python" />
               <span>Python</span>
             </div>
             <div class="skill-item">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" alt="Kotlin" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg"
+                alt="Kotlin" />
               <span>Kotlin</span>
             </div>
           </div>
@@ -309,7 +357,8 @@
           <h3 class="skill-group-label">Database & Version Control</h3>
           <div class="skill-list">
             <div class="skill-item">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
+                alt="MySQL" />
               <span>MySQL</span>
             </div>
             <div class="skill-item">
@@ -317,7 +366,8 @@
               <span>Git</span>
             </div>
             <div class="skill-item">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" class="icon-invert" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+                alt="GitHub" class="icon-invert" />
               <span>GitHub</span>
             </div>
           </div>
@@ -348,27 +398,37 @@
             <span class="pcard-index">01</span>
             <div class="pcard-links">
               <a href="#" class="icon-link" title="GitHub">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" class="icon-invert" />
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+                  alt="GitHub" class="icon-invert" />
               </a>
               <a href="#" class="icon-link" title="Live Demo">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-                  <polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
                 </svg>
               </a>
             </div>
           </div>
           <h3 class="pcard-name">E-Commerce Platform</h3>
-          <p class="pcard-desc">Aplikasi belanja online lengkap dengan manajemen produk, keranjang belanja, autentikasi pengguna, dan integrasi payment gateway sederhana.</p>
+          <p class="pcard-desc">Aplikasi belanja online lengkap dengan manajemen produk, keranjang belanja, autentikasi
+            pengguna, dan integrasi payment gateway sederhana.</p>
           <div class="pcard-stack">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Laravel" title="Laravel" />
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" />
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" title="Bootstrap" />
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" />
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg"
+              alt="Laravel" title="Laravel" />
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL"
+              title="MySQL" />
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg"
+              alt="Bootstrap" title="Bootstrap" />
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+              alt="JavaScript" title="JavaScript" />
           </div>
           <a href="#" class="pcard-cta">
             Lihat Project
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
           </a>
         </article>
 
@@ -377,27 +437,37 @@
             <span class="pcard-index">02</span>
             <div class="pcard-links">
               <a href="#" class="icon-link" title="GitHub">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" class="icon-invert" />
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+                  alt="GitHub" class="icon-invert" />
               </a>
               <a href="#" class="icon-link" title="Live Demo">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-                  <polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
                 </svg>
               </a>
             </div>
           </div>
           <h3 class="pcard-name">Sistem Manajemen Inventaris</h3>
-          <p class="pcard-desc">Dashboard berbasis web untuk mengelola stok barang, laporan penjualan, dan manajemen supplier dengan visualisasi data interaktif.</p>
+          <p class="pcard-desc">Dashboard berbasis web untuk mengelola stok barang, laporan penjualan, dan manajemen
+            supplier dengan visualisasi data interaktif.</p>
           <div class="pcard-stack">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" alt="Vue.js" title="Vue.js" />
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" />
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" />
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind" title="Tailwind" />
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" alt="Vue.js"
+              title="Vue.js" />
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg"
+              alt="Node.js" title="Node.js" />
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL"
+              title="MySQL" />
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"
+              alt="Tailwind" title="Tailwind" />
           </div>
           <a href="#" class="pcard-cta">
             Lihat Project
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
           </a>
         </article>
 
@@ -406,27 +476,37 @@
             <span class="pcard-index">03</span>
             <div class="pcard-links">
               <a href="#" class="icon-link" title="GitHub">
-                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" class="icon-invert" />
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+                  alt="GitHub" class="icon-invert" />
               </a>
               <a href="#" class="icon-link" title="Live Demo">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-                  <polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/>
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
                 </svg>
               </a>
             </div>
           </div>
           <h3 class="pcard-name">Blog CMS Minimalis</h3>
-          <p class="pcard-desc">Content Management System untuk blog personal dengan editor rich-text, manajemen kategori & tag, serta optimasi SEO bawaan.</p>
+          <p class="pcard-desc">Content Management System untuk blog personal dengan editor rich-text, manajemen
+            kategori & tag, serta optimasi SEO bawaan.</p>
           <div class="pcard-stack">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP" title="PHP" />
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" />
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" />
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" />
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP"
+              title="PHP" />
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL"
+              title="MySQL" />
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+              alt="JavaScript" title="JavaScript" />
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3"
+              title="CSS3" />
           </div>
           <a href="#" class="pcard-cta">
             Lihat Project
-            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
+            </svg>
           </a>
         </article>
 
@@ -448,7 +528,9 @@
       <div class="timeline reveal">
 
         <div class="tl-item">
-          <div class="tl-marker"><div class="tl-dot"></div></div>
+          <div class="tl-marker">
+            <div class="tl-dot"></div>
+          </div>
           <div class="tl-body">
             <div class="tl-meta">
               <span class="tl-period">2022 — Sekarang</span>
@@ -456,12 +538,16 @@
             </div>
             <h3 class="tl-role">S1 Teknik Informatika</h3>
             <p class="tl-org">Universitas XYZ — Pekanbaru, Riau</p>
-            <p class="tl-desc">Menempuh pendidikan sarjana dengan fokus pada pengembangan perangkat lunak, basis data, jaringan komputer, dan algoritma. Aktif dalam UKM programming dan berbagai kompetisi koding tingkat regional.</p>
+            <p class="tl-desc">Menempuh pendidikan sarjana dengan fokus pada pengembangan perangkat lunak, basis data,
+              jaringan komputer, dan algoritma. Aktif dalam UKM programming dan berbagai kompetisi koding tingkat
+              regional.</p>
           </div>
         </div>
 
         <div class="tl-item">
-          <div class="tl-marker"><div class="tl-dot"></div></div>
+          <div class="tl-marker">
+            <div class="tl-dot"></div>
+          </div>
           <div class="tl-body">
             <div class="tl-meta">
               <span class="tl-period">Jan — Mar 2024</span>
@@ -469,12 +555,15 @@
             </div>
             <h3 class="tl-role">Web Developer Intern</h3>
             <p class="tl-org">PT. Teknologi Nusantara — Remote</p>
-            <p class="tl-desc">Berkontribusi dalam pengembangan fitur baru pada sistem internal perusahaan menggunakan Laravel dan Vue.js. Berkolaborasi menggunakan Git dan metodologi Agile/Scrum.</p>
+            <p class="tl-desc">Berkontribusi dalam pengembangan fitur baru pada sistem internal perusahaan menggunakan
+              Laravel dan Vue.js. Berkolaborasi menggunakan Git dan metodologi Agile/Scrum.</p>
           </div>
         </div>
 
         <div class="tl-item">
-          <div class="tl-marker"><div class="tl-dot"></div></div>
+          <div class="tl-marker">
+            <div class="tl-dot"></div>
+          </div>
           <div class="tl-body">
             <div class="tl-meta">
               <span class="tl-period">2023</span>
@@ -482,9 +571,148 @@
             </div>
             <h3 class="tl-role">Fullstack Web Developer</h3>
             <p class="tl-org">Freelance Project</p>
-            <p class="tl-desc">Mengembangkan beberapa website untuk klien lokal — mulai dari company profile, sistem pemesanan online, hingga aplikasi manajemen sederhana berbasis web.</p>
+            <p class="tl-desc">Mengembangkan beberapa website untuk klien lokal — mulai dari company profile, sistem
+              pemesanan online, hingga aplikasi manajemen sederhana berbasis web.</p>
           </div>
         </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CERTIFICATES & ACHIEVEMENTS
+  ════════════════════════════════════════ -->
+  <section id="certificates">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-num">06</span>
+        <h2 class="section-title">Certificates & <em>Achievements</em></h2>
+        <div class="section-rule"></div>
+      </div>
+
+      <div class="certs-grid">
+
+        <!-- Certificate Card 1 -->
+        <article class="cert-card reveal delay-1">
+          <div class="cert-img">
+            <!-- Replace with: <img src="cert-1.jpg" alt="Certificate Title"> -->
+            <div class="cert-img-placeholder">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <circle cx="8.5" cy="8.5" r="1.5" />
+                <polyline points="21 15 16 10 5 21" />
+              </svg>
+              <span>Sertifikat</span>
+            </div>
+          </div>
+          <div class="cert-body">
+            <span class="cert-category">Kompetisi</span>
+            <h3 class="cert-title">Nama Sertifikat / Piagam</h3>
+            <p class="cert-issuer">Dikeluarkan oleh Organisasi/Institusi</p>
+            <span class="cert-date">2024</span>
+          </div>
+        </article>
+
+        <!-- Certificate Card 2 -->
+        <article class="cert-card reveal delay-2">
+          <div class="cert-img">
+            <div class="cert-img-placeholder">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <circle cx="8.5" cy="8.5" r="1.5" />
+                <polyline points="21 15 16 10 5 21" />
+              </svg>
+              <span>Sertifikat</span>
+            </div>
+          </div>
+          <div class="cert-body">
+            <span class="cert-category">Pelatihan</span>
+            <h3 class="cert-title">Nama Sertifikat / Piagam</h3>
+            <p class="cert-issuer">Dikeluarkan oleh Organisasi/Institusi</p>
+            <span class="cert-date">2024</span>
+          </div>
+        </article>
+
+        <!-- Certificate Card 3 -->
+        <article class="cert-card reveal delay-3">
+          <div class="cert-img">
+            <div class="cert-img-placeholder">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <circle cx="8.5" cy="8.5" r="1.5" />
+                <polyline points="21 15 16 10 5 21" />
+              </svg>
+              <span>Sertifikat</span>
+            </div>
+          </div>
+          <div class="cert-body">
+            <span class="cert-category">Seminar</span>
+            <h3 class="cert-title">Nama Sertifikat / Piagam</h3>
+            <p class="cert-issuer">Dikeluarkan oleh Organisasi/Institusi</p>
+            <span class="cert-date">2023</span>
+          </div>
+        </article>
+
+        <!-- Certificate Card 4 -->
+        <article class="cert-card reveal delay-1">
+          <div class="cert-img">
+            <div class="cert-img-placeholder">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <circle cx="8.5" cy="8.5" r="1.5" />
+                <polyline points="21 15 16 10 5 21" />
+              </svg>
+              <span>Sertifikat</span>
+            </div>
+          </div>
+          <div class="cert-body">
+            <span class="cert-category">Online Course</span>
+            <h3 class="cert-title">Nama Sertifikat / Piagam</h3>
+            <p class="cert-issuer">Dikeluarkan oleh Organisasi/Institusi</p>
+            <span class="cert-date">2023</span>
+          </div>
+        </article>
+
+        <!-- Certificate Card 5 -->
+        <article class="cert-card reveal delay-2">
+          <div class="cert-img">
+            <div class="cert-img-placeholder">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <circle cx="8.5" cy="8.5" r="1.5" />
+                <polyline points="21 15 16 10 5 21" />
+              </svg>
+              <span>Sertifikat</span>
+            </div>
+          </div>
+          <div class="cert-body">
+            <span class="cert-category">Workshop</span>
+            <h3 class="cert-title">Nama Sertifikat / Piagam</h3>
+            <p class="cert-issuer">Dikeluarkan oleh Organisasi/Institusi</p>
+            <span class="cert-date">2023</span>
+          </div>
+        </article>
+
+        <!-- Certificate Card 6 -->
+        <article class="cert-card reveal delay-3">
+          <div class="cert-img">
+            <div class="cert-img-placeholder">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
+                <rect x="3" y="3" width="18" height="18" rx="2" />
+                <circle cx="8.5" cy="8.5" r="1.5" />
+                <polyline points="21 15 16 10 5 21" />
+              </svg>
+              <span>Sertifikat</span>
+            </div>
+          </div>
+          <div class="cert-body">
+            <span class="cert-category">Penghargaan</span>
+            <h3 class="cert-title">Nama Sertifikat / Piagam</h3>
+            <p class="cert-issuer">Dikeluarkan oleh Organisasi/Institusi</p>
+            <span class="cert-date">2022</span>
+          </div>
+        </article>
 
       </div>
     </div>
@@ -496,19 +724,22 @@
   <section id="contact">
     <div class="container">
       <div class="section-head reveal">
-        <span class="section-num">06</span>
+        <span class="section-num">07</span>
         <h2 class="section-title">Get In <em>Touch</em></h2>
         <div class="section-rule"></div>
       </div>
 
       <div class="contact-layout">
         <div class="contact-text reveal-left">
-          <p class="contact-lead">Saya selalu terbuka untuk peluang baru, kolaborasi project, maupun sekadar diskusi soal teknologi.</p>
-          <p class="contact-sub">Jangan ragu untuk menghubungi saya melalui channel di bawah — saya biasanya membalas dalam 24 jam.</p>
+          <p class="contact-lead">Saya selalu terbuka untuk peluang baru, kolaborasi project, maupun sekadar diskusi
+            soal teknologi.</p>
+          <p class="contact-sub">Jangan ragu untuk menghubungi saya melalui channel di bawah — saya biasanya membalas
+            dalam 24 jam.</p>
           <a href="mailto:yourname@email.com" class="btn btn-primary">
             Kirim Email
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-              <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
             </svg>
           </a>
         </div>
@@ -517,41 +748,50 @@
           <a href="mailto:yourname@email.com" class="channel-card">
             <div class="channel-icon">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
               </svg>
             </div>
             <div class="channel-info">
               <span class="channel-label">Email</span>
               <span class="channel-value">yourname@email.com</span>
             </div>
-            <svg class="channel-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+            <svg class="channel-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
             </svg>
           </a>
 
           <a href="https://github.com/yourname" target="_blank" rel="noopener" class="channel-card">
             <div class="channel-icon">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" class="icon-invert" width="18" height="18" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+                alt="GitHub" class="icon-invert" width="18" height="18" />
             </div>
             <div class="channel-info">
               <span class="channel-label">GitHub</span>
               <span class="channel-value">github.com/yourname</span>
             </div>
-            <svg class="channel-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+            <svg class="channel-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
             </svg>
           </a>
 
           <a href="https://linkedin.com/in/yourname" target="_blank" rel="noopener" class="channel-card">
             <div class="channel-icon">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="18" height="18" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg"
+                alt="LinkedIn" width="18" height="18" />
             </div>
             <div class="channel-info">
               <span class="channel-label">LinkedIn</span>
               <span class="channel-value">linkedin.com/in/yourname</span>
             </div>
-            <svg class="channel-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+            <svg class="channel-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <line x1="5" y1="12" x2="19" y2="12" />
+              <polyline points="12 5 19 12 12 19" />
             </svg>
           </a>
         </div>
@@ -568,23 +808,29 @@
       <div class="footer-socials">
         <a href="mailto:yourname@email.com" class="fsocial" aria-label="Email">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
           </svg>
         </a>
         <a href="https://github.com/yourname" target="_blank" rel="noopener" class="fsocial" aria-label="GitHub">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" class="icon-invert" width="15" height="15" />
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub"
+            class="icon-invert" width="15" height="15" />
         </a>
         <a href="https://linkedin.com/in/yourname" target="_blank" rel="noopener" class="fsocial" aria-label="LinkedIn">
-          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="15" height="15" />
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg"
+            alt="LinkedIn" width="15" height="15" />
         </a>
       </div>
     </div>
   </footer>
 
   <button id="back-to-top" aria-label="Kembali ke atas">
-    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
   </button>
 
   <script src="script.js"></script>
 </body>
+
 </html>
