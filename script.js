@@ -65,23 +65,23 @@
   }, { passive: true });
 
   const navObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    const id = entry.target.id;
-    const link = document.querySelector(`.nav-links a[href="#${id}"]`);
-    if (!link) return;
+    entries.forEach(entry => {
+      const id = entry.target.id;
+      const link = document.querySelector(`.nav-links a[href="#${id}"]`);
+      if (!link) return;
 
-    if (entry.intersectionRatio >= 0.5) {
-      document.querySelectorAll('.nav-links a.active')
-        .forEach(a => a.classList.remove('active'));
-      link.classList.add('active');
-    }
+      if (entry.intersectionRatio >= 0.5) {
+        document.querySelectorAll('.nav-links a.active')
+          .forEach(a => a.classList.remove('active'));
+        link.classList.add('active');
+      }
+    });
+  }, {
+    threshold: [0.5]
   });
-}, {
-  threshold: [0.5]
-});
 
-document.querySelectorAll('section[id]')
-  .forEach(section => navObserver.observe(section));
+  document.querySelectorAll('section[id]')
+    .forEach(section => navObserver.observe(section));
 
   /* ── BACK TO TOP ──────────────────────────────── */
   backToTop.addEventListener('click', () => {
@@ -104,7 +104,7 @@ document.querySelectorAll('section[id]')
   document.querySelectorAll('.reveal, .reveal-left, .reveal-right')
     .forEach(el => revealObserver.observe(el));
 
-   /* ── TYPEWRITER TEXT ───────────────────────────── */
+  /* ── TYPEWRITER TEXT ───────────────────────────── */
   const rotTrack = document.getElementById('rotatingRole');
 
   if (rotTrack) {
@@ -203,6 +203,7 @@ document.querySelectorAll('section[id]')
     const source = card.dataset.projectSource || '#';
     const website = card.dataset.projectWebsite || '';
     const image = card.dataset.projectImage || '';
+    const projectType = card.dataset.projectType || 'web';
 
     // Populate modal
     pmTitle.textContent = name;
@@ -221,17 +222,36 @@ document.querySelectorAll('section[id]')
       pmPlaceholder.style.display = 'flex';
     }
 
-    // Handle website button
+    // Update button label & icon based on project type
+    if (projectType === 'app-mobile') {
+      pmWebsiteBtn.innerHTML = `
+        <img src="icon/smartphone-call.png" alt="Mobile App" width="18" height="18" style="filter: brightness(0) invert(1);" />
+        View Apps`;
+    } else if (projectType === 'app-desktop') {
+      pmWebsiteBtn.innerHTML = `
+        <img src="icon/computer.png" alt="Desktop App" width="18" height="18" style="filter: brightness(0) invert(1);" />
+        View Apps`;
+    } else {
+      pmWebsiteBtn.innerHTML = `
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="12" cy="12" r="10" />
+          <line x1="2" y1="12" x2="22" y2="12" />
+          <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+        </svg>
+        View Website`;
+    }
+
+    // Handle link button
     if (website && website.trim() !== '' && website.trim() !== '#') {
-      // Has a valid website link — normal behavior
+      // Has a valid link — normal behavior
       pmWebsiteBtn.href = website;
       pmWebsiteBtn.onclick = null;
     } else if (website.trim() === '#') {
-      // Has "#" — still valid website link
+      // Has "#" — still valid link
       pmWebsiteBtn.href = website;
       pmWebsiteBtn.onclick = null;
     } else {
-      // No website link — show toast
+      // No link — show toast
       pmWebsiteBtn.href = 'javascript:void(0)';
       pmWebsiteBtn.removeAttribute('target');
       pmWebsiteBtn.onclick = function (e) {

@@ -346,6 +346,11 @@
                 alt="Kotlin" />
               <span>Kotlin</span>
             </div>
+            <div class="skill-item">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg"
+                alt="Dart (Flutter)" />
+              <span>Dart (Flutter)</span>
+            </div>
           </div>
         </div>
 
@@ -412,9 +417,9 @@
           data-project-desc="An inventory management project designed with three distinct user levels, each having specific roles and access permissions. 
           The system provides full CRUD functionality to efficiently manage inventory data. 
           It also implements a structured three-stage approval workflow to ensure proper authorization and control over requests. 
-          Additionally, a dedicated mobile application is available for level 1 users to enable easy access and real-time updates." 
+          Additionally, a dedicated mobile application is available for level 1 users to enable easy access and real-time updates."
           data-project-source="https://github.com/christianelbert3774/Inventori-BPS.git" data-project-website=""
-          data-project-image="project/project1.png">
+          data-project-type="web" data-project-image="project/project1.png">
           <div class="pcard-top">
             <span class="pcard-index">01</span>
             <div class="pcard-links">
@@ -462,8 +467,7 @@
           It offers two operating modes: a normal mode for applying single edits and a stack mode that allows users to combine multiple transformations in sequence. 
           This dual-mode approach makes it easier for users to handle both simple and complex image modifications efficiently."
           data-project-source="https://github.com/christianelbert3774/Aplikasi-Pengolahan-Citra-Digital.git"
-          data-project-website=""
-          data-project-image="project/project2.png">
+          data-project-website="" data-project-type="app-desktop" data-project-image="project/project2.png">
           <div class="pcard-top">
             <span class="pcard-index">02</span>
             <div class="pcard-links">
@@ -498,14 +502,17 @@
           </button>
         </article>
 
-        <article class="pcard reveal delay-3" data-project-name="Blog CMS Minimalis"
-          data-project-desc="Content Management System untuk blog personal dengan editor rich-text, manajemen kategori & tag, serta optimasi SEO bawaan. CMS ini dibangun dengan fokus pada kecepatan dan kemudahan penggunaan, dilengkapi dengan sistem theming yang fleksibel, analitik pengunjung built-in, dan dukungan multi-bahasa."
-          data-project-source="#" data-project-website=""
-          data-project-image="">
+        <article class="pcard reveal delay-3" data-project-name="Serenify" data-project-desc="Serenify is a modern Android soundscape and noise generator app designed to help users focus, relax, 
+          and sleep better through a fully customizable audio experience. Built with Flutter, it features multi-layer ambient sound mixing 
+          (rain, café, ocean waves, Lo-fi music, and more), custom audio import, 
+          and so on. The app runs 100% offline with no backend dependency, emphasizing performance, 
+          storage efficiency, and a clean, calming user experience."
+          data-project-source="https://github.com/christianelbert3774/Serenify.git" data-project-website=""
+          data-project-type="app-mobile" data-project-image="project/project3.jpeg">
           <div class="pcard-top">
             <span class="pcard-index">03</span>
             <div class="pcard-links">
-              <a href="#" class="icon-link" title="GitHub">
+              <a href="https://github.com/christianelbert3774/Serenify.git" class="icon-link" title="GitHub">
                 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
                   alt="GitHub" class="icon-invert" />
               </a>
@@ -518,18 +525,12 @@
               </a>
             </div>
           </div>
-          <h3 class="pcard-name">Blog CMS Minimalis</h3>
-          <p class="pcard-desc">Content Management System untuk blog personal dengan editor rich-text, manajemen
-            kategori & tag, serta optimasi SEO bawaan.</p>
+          <h3 class="pcard-name">Serenify</h3>
+          <p class="pcard-desc">A modern offline Android soundscape and noise generator app featuring real-time noise
+            synthesis, ambient audio mixing, custom audio import, and seamless background playback.</p>
           <div class="pcard-stack">
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP"
-              title="PHP" />
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL"
-              title="MySQL" />
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
-              alt="JavaScript" title="JavaScript" />
-            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3"
-              title="CSS3" />
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg"
+              alt="Flutter" title="Flutter" />
           </div>
           <button class="pcard-cta" onclick="openProjectModal(this)">
             Lihat Project
@@ -543,77 +544,77 @@
       </div>
     </div>
     <!-- Project Detail Modal -->
-  <div class="project-modal-overlay" id="projectModal">
-    <div class="project-modal">
-      <button class="project-modal-close" id="projectModalClose" aria-label="Close modal">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <line x1="18" y1="6" x2="6" y2="18" />
-          <line x1="6" y1="6" x2="18" y2="18" />
-        </svg>
-      </button>
+    <div class="project-modal-overlay" id="projectModal">
+      <div class="project-modal">
+        <button class="project-modal-close" id="projectModalClose" aria-label="Close modal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
 
-      <div class="project-modal-body">
-        <!-- Left: Visual area -->
-        <div class="pm-visual">
-          <div class="pm-visual-inner">
-            <!-- Placeholder (shown when no image) -->
-            <div class="pm-placeholder" id="pmPlaceholder">
-              <div class="pm-decor-grid"></div>
-              <div class="pm-decor-orb pm-decor-orb-1"></div>
-              <div class="pm-decor-orb pm-decor-orb-2"></div>
-              <div class="pm-icon-wrap">
-                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
-                  <polyline points="16 18 22 12 16 6" />
-                  <polyline points="8 6 2 12 8 18" />
-                </svg>
+        <div class="project-modal-body">
+          <!-- Left: Visual area -->
+          <div class="pm-visual">
+            <div class="pm-visual-inner">
+              <!-- Placeholder (shown when no image) -->
+              <div class="pm-placeholder" id="pmPlaceholder">
+                <div class="pm-decor-grid"></div>
+                <div class="pm-decor-orb pm-decor-orb-1"></div>
+                <div class="pm-decor-orb pm-decor-orb-2"></div>
+                <div class="pm-icon-wrap">
+                  <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1">
+                    <polyline points="16 18 22 12 16 6" />
+                    <polyline points="8 6 2 12 8 18" />
+                  </svg>
+                </div>
+              </div>
+              <!-- Project image (shown when image exists) -->
+              <img class="pm-project-img" id="pmProjectImg" src="" alt="" />
+              <span class="pm-category" id="pmCategory">Web Development</span>
+            </div>
+          </div>
+
+          <!-- Right: Content area -->
+          <div class="pm-content">
+            <div class="pm-content-inner">
+              <h2 class="pm-title" id="pmTitle">Project Name</h2>
+              <div class="pm-divider"></div>
+              <p class="pm-desc" id="pmDesc">Project description goes here...</p>
+
+              <div class="pm-actions">
+                <a href="#" class="pm-btn pm-btn-source" id="pmSourceBtn" target="_blank" rel="noopener">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                  </svg>
+                  View Source Code
+                </a>
+                <a href="#" class="pm-btn pm-btn-website" id="pmWebsiteBtn" target="_blank" rel="noopener">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <circle cx="12" cy="12" r="10" />
+                    <line x1="2" y1="12" x2="22" y2="12" />
+                    <path
+                      d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                  </svg>
+                  View Website
+                </a>
               </div>
             </div>
-            <!-- Project image (shown when image exists) -->
-            <img class="pm-project-img" id="pmProjectImg" src="" alt="" />
-            <span class="pm-category" id="pmCategory">Web Development</span>
           </div>
         </div>
 
-        <!-- Right: Content area -->
-        <div class="pm-content">
-          <div class="pm-content-inner">
-            <h2 class="pm-title" id="pmTitle">Project Name</h2>
-            <div class="pm-divider"></div>
-            <p class="pm-desc" id="pmDesc">Project description goes here...</p>
-
-            <div class="pm-actions">
-              <a href="#" class="pm-btn pm-btn-source" id="pmSourceBtn" target="_blank" rel="noopener">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <path
-                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-                </svg>
-                View Source Code
-              </a>
-              <a href="#" class="pm-btn pm-btn-website" id="pmWebsiteBtn" target="_blank" rel="noopener">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                  <circle cx="12" cy="12" r="10" />
-                  <line x1="2" y1="12" x2="22" y2="12" />
-                  <path
-                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
-                </svg>
-                View Website
-              </a>
-            </div>
-          </div>
+        <!-- Toast notification -->
+        <div class="pm-toast" id="pmToast">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="12" y1="8" x2="12" y2="12" />
+            <line x1="12" y1="16" x2="12.01" y2="16" />
+          </svg>
+          <span>Website/Apps not ready yet, only source code</span>
         </div>
-      </div>
-
-      <!-- Toast notification -->
-      <div class="pm-toast" id="pmToast">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <circle cx="12" cy="12" r="10" />
-          <line x1="12" y1="8" x2="12" y2="12" />
-          <line x1="12" y1="16" x2="12.01" y2="16" />
-        </svg>
-        <span>Website not ready yet, only source code</span>
       </div>
     </div>
-  </div>
   </section>
 
   <!-- Journey Section -->
@@ -865,7 +866,7 @@
       </div>
     </div>
   </section>
-  
+
 
   <!-- Footer -->
   <footer>
