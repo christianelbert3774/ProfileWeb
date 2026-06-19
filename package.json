@@ -1,0 +1,23 @@
+{
+  "name": "christian-elbert-portfolio",
+  "version": "1.0.0",
+  "description": "Christian Elbert's personal portfolio website",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/christianelbert3774/ProfileWeb.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/christianelbert3774/ProfileWeb/issues"
+  },
+  "homepage": "https://github.com/christianelbert3774/ProfileWeb#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
